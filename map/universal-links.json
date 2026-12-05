@@ -1,0 +1,909 @@
+{
+  "application_identifier": "8W66MEA7DD.com.spotify.client",
+  "domains": {
+    "wl.spotify.com": {
+      "source": "https://wl.spotify.com/.well-known/apple-app-site-association",
+      "final_url": "https://wl.spotify.com/.well-known/apple-app-site-association",
+      "rules_for_signed_app": [
+        {
+          "appIDs": [
+            "8W66MEA7DD.com.spotify.client.internal",
+            "8W66MEA7DD.com.spotify.client",
+            "78U2H6KMAF.com.spotify.client",
+            "78U2H6KMAF.com.spotify.client.internal",
+            "GACAHMN7PB.com.spotify.client"
+          ],
+          "components": [
+            {
+              "/": "*",
+              "?": {
+                "$web_only": "true"
+              },
+              "exclude": true,
+              "comment": "Matches any URL whose path is * and which has a query item with name '$web_only' and value 'true' and instructs the system NOT to open it as a Universal link"
+            },
+            {
+              "/": "*",
+              "?": {
+                "%24web_only": "true"
+              },
+              "exclude": true,
+              "comment": "Matches any URL whose path is * and which has a query item with name '%24web_only' and value 'true' and instructs the system NOT to open it as a Universal link"
+            },
+            {
+              "/": "/uni/*",
+              "comment": "Matches any URL whose path is /uni/* and instructs the system to open it as a Universal link"
+            }
+          ]
+        }
+      ]
+    },
+    "to.spotify.com": {
+      "source": "https://to.spotify.com/.well-known/apple-app-site-association",
+      "final_url": "https://to.spotify.com/.well-known/apple-app-site-association",
+      "rules_for_signed_app": [
+        {
+          "appIDs": [
+            "8W66MEA7DD.com.spotify.client.internal",
+            "8W66MEA7DD.com.spotify.client",
+            "78U2H6KMAF.com.spotify.client",
+            "78U2H6KMAF.com.spotify.client.internal",
+            "GACAHMN7PB.com.spotify.client"
+          ],
+          "components": [
+            {
+              "/": "*",
+              "?": {
+                "$web_only": "true"
+              },
+              "exclude": true,
+              "comment": "Matches any URL whose path is * and which has a query item with name '$web_only' and value 'true' and instructs the system NOT to open it as a Universal link"
+            },
+            {
+              "/": "*",
+              "?": {
+                "%24web_only": "true"
+              },
+              "exclude": true,
+              "comment": "Matches any URL whose path is * and which has a query item with name '%24web_only' and value 'true' and instructs the system NOT to open it as a Universal link"
+            },
+            {
+              "/": "/e/*",
+              "exclude": true,
+              "comment": "Matches any URL whose path is /e/* and instructs the system NOT to open it as a Universal link"
+            },
+            {
+              "/": "*",
+              "comment": "Matches any URL whose path is * and instructs the system to open it as a Universal link"
+            },
+            {
+              "/": "/",
+              "comment": "Matches any URL whose path is / and instructs the system to open it as a Universal link"
+            }
+          ]
+        }
+      ]
+    },
+    "spotify.app.link": {
+      "source": "https://spotify.app.link/.well-known/apple-app-site-association",
+      "final_url": "https://spotify.app.link/.well-known/apple-app-site-association",
+      "rules_for_signed_app": [
+        {
+          "appIDs": [
+            "8W66MEA7DD.com.spotify.client.internal",
+            "8W66MEA7DD.com.spotify.client",
+            "78U2H6KMAF.com.spotify.client",
+            "78U2H6KMAF.com.spotify.client.internal",
+            "GACAHMN7PB.com.spotify.client"
+          ],
+          "components": [
+            {
+              "/": "*",
+              "?": {
+                "$web_only": "true"
+              },
+              "exclude": true,
+              "comment": "Matches any URL whose path is * and which has a query item with name '$web_only' and value 'true' and instructs the system NOT to open it as a Universal link"
+            },
+            {
+              "/": "*",
+              "?": {
+                "%24web_only": "true"
+              },
+              "exclude": true,
+              "comment": "Matches any URL whose path is * and which has a query item with name '%24web_only' and value 'true' and instructs the system NOT to open it as a Universal link"
+            },
+            {
+              "/": "/e/*",
+              "exclude": true,
+              "comment": "Matches any URL whose path is /e/* and instructs the system NOT to open it as a Universal link"
+            },
+            {
+              "/": "*",
+              "comment": "Matches any URL whose path is * and instructs the system to open it as a Universal link"
+            },
+            {
+              "/": "/",
+              "comment": "Matches any URL whose path is / and instructs the system to open it as a Universal link"
+            }
+          ]
+        }
+      ]
+    },
+    "spotify.link": {
+      "source": "https://spotify.link/.well-known/apple-app-site-association",
+      "final_url": "https://spotify.link/.well-known/apple-app-site-association",
+      "rules_for_signed_app": [
+        {
+          "appIDs": [
+            "8W66MEA7DD.com.spotify.client.internal",
+            "8W66MEA7DD.com.spotify.client",
+            "78U2H6KMAF.com.spotify.client",
+            "78U2H6KMAF.com.spotify.client.internal",
+            "GACAHMN7PB.com.spotify.client"
+          ],
+          "components": [
+            {
+              "/": "*",
+              "?": {
+                "$web_only": "true"
+              },
+              "exclude": true,
+              "comment": "Matches any URL whose path is * and which has a query item with name '$web_only' and value 'true' and instructs the system NOT to open it as a Universal link"
+            },
+            {
+              "/": "*",
+              "?": {
+                "%24web_only": "true"
+              },
+              "exclude": true,
+              "comment": "Matches any URL whose path is * and which has a query item with name '%24web_only' and value 'true' and instructs the system NOT to open it as a Universal link"
+            },
+            {
+              "/": "/e/*",
+              "exclude": true,
+              "comment": "Matches any URL whose path is /e/* and instructs the system NOT to open it as a Universal link"
+            },
+            {
+              "/": "*",
+              "comment": "Matches any URL whose path is * and instructs the system to open it as a Universal link"
+            },
+            {
+              "/": "/",
+              "comment": "Matches any URL whose path is / and instructs the system to open it as a Universal link"
+            }
+          ]
+        }
+      ]
+    },
+    "spotify.com": {
+      "source": "https://spotify.com/.well-known/apple-app-site-association",
+      "final_url": "https://www.spotify.com/.well-known/apple-app-site-association",
+      "rules_for_signed_app": [
+        {
+          "appID": "8W66MEA7DD.com.spotify.client",
+          "paths": [
+            "/pair",
+            "/onlyyou",
+            "/onlyyou/",
+            "/*/onlyyou",
+            "/*/onlyyou/",
+            "/wrapped",
+            "/wrapped/",
+            "/*/wrapped",
+            "/*/wrapped/",
+            "/wrapped-share/*",
+            "/wrapped-share/*/",
+            "/*/wrapped-share/*",
+            "/*/wrapped-share/*/",
+            "/listeningstats/instanceshare/*",
+            "/listeningstats/instanceshare/*/",
+            "/*/listeningstats/instanceshare/*",
+            "/*/listeningstats/instanceshare/*/",
+            "/account/parental-consent/create-managed-account",
+            "/account/parental-consent/create-managed-account/",
+            "/*/account/parental-consent/create-managed-account",
+            "/*/account/parental-consent/create-managed-account/",
+            "/account/parental-consent/change-to-managed-account",
+            "/account/parental-consent/change-to-managed-account/",
+            "/*/account/parental-consent/change-to-managed-account",
+            "/*/account/parental-consent/change-to-managed-account/",
+            "/account/managed-accounts/child/*/requests",
+            "/account/managed-accounts/child/*/requests/",
+            "/*/account/managed-accounts/child/*/requests",
+            "/*/account/managed-accounts/child/*/requests/",
+            "/account/parental-consent/link-account/*",
+            "/account/parental-consent/link-account/*/",
+            "/*/account/parental-consent/link-account/*",
+            "/*/account/parental-consent/link-account/*/"
+          ]
+        }
+      ]
+    },
+    "www.spotify.com": {
+      "source": "https://www.spotify.com/.well-known/apple-app-site-association",
+      "final_url": "https://www.spotify.com/.well-known/apple-app-site-association",
+      "rules_for_signed_app": [
+        {
+          "appID": "8W66MEA7DD.com.spotify.client",
+          "paths": [
+            "/pair",
+            "/onlyyou",
+            "/onlyyou/",
+            "/*/onlyyou",
+            "/*/onlyyou/",
+            "/wrapped",
+            "/wrapped/",
+            "/*/wrapped",
+            "/*/wrapped/",
+            "/wrapped-share/*",
+            "/wrapped-share/*/",
+            "/*/wrapped-share/*",
+            "/*/wrapped-share/*/",
+            "/listeningstats/instanceshare/*",
+            "/listeningstats/instanceshare/*/",
+            "/*/listeningstats/instanceshare/*",
+            "/*/listeningstats/instanceshare/*/",
+            "/account/parental-consent/create-managed-account",
+            "/account/parental-consent/create-managed-account/",
+            "/*/account/parental-consent/create-managed-account",
+            "/*/account/parental-consent/create-managed-account/",
+            "/account/parental-consent/change-to-managed-account",
+            "/account/parental-consent/change-to-managed-account/",
+            "/*/account/parental-consent/change-to-managed-account",
+            "/*/account/parental-consent/change-to-managed-account/",
+            "/account/managed-accounts/child/*/requests",
+            "/account/managed-accounts/child/*/requests/",
+            "/*/account/managed-accounts/child/*/requests",
+            "/*/account/managed-accounts/child/*/requests/",
+            "/account/parental-consent/link-account/*",
+            "/account/parental-consent/link-account/*/",
+            "/*/account/parental-consent/link-account/*",
+            "/*/account/parental-consent/link-account/*/"
+          ]
+        }
+      ]
+    },
+    "open.spotify.com": {
+      "source": "https://open.spotify.com/.well-known/apple-app-site-association",
+      "final_url": "https://open.spotify.com/.well-known/apple-app-site-association",
+      "rules_for_signed_app": [
+        {
+          "appID": "8W66MEA7DD.com.spotify.client",
+          "paths": [
+            "NOT /__noul__/*",
+            "/album/*",
+            "/artist/*",
+            "/track/*",
+            "/user/*",
+            "/id/*",
+            "/show/*",
+            "/episode/*",
+            "/playlist/*",
+            "/home",
+            "/playlist-format/*",
+            "/browse/*",
+            "/browse",
+            "/search",
+            "/search/*",
+            "/blend/invitation",
+            "/blend/party/*",
+            "/blend/taste-match/*",
+            "/blend/ci/*",
+            "/jam",
+            "/jam/*",
+            "/integration/*/jam",
+            "/room/*",
+            "/config",
+            "/preferences",
+            "/settings/hifi",
+            "/settings/kids-family-exclude",
+            "/settings/notifications/*",
+            "/concerts",
+            "/concert/*",
+            "/concert-campaign/*",
+            "/genre/*",
+            "/cultural-moment/*",
+            "/daily-mix-hub",
+            "/made-for-you",
+            "/charts",
+            "/collection",
+            "/collection/*",
+            "/clip/*",
+            "/podcast-chapter/*",
+            "/carthing",
+            "/radio",
+            "/station/*",
+            "/socialsession/*",
+            "/tokenenabled/*",
+            "/site/*",
+            "/presents/*",
+            "/sitemodal/*",
+            "/wrapped",
+            "/wrapped/*",
+            "/datastories/wrapped",
+            "/datastories/*",
+            "/kallax/*",
+            "/new/*",
+            "/playlists",
+            "/playlists/by-you",
+            "/collection/playlists",
+            "/prerelease/*",
+            "/music-video-prerelease/*",
+            "/aaa/t",
+            "/internal/*",
+            "/birthdays/*",
+            "/listeningstats/*",
+            "/listeningstats",
+            "/listening-activity/*",
+            "/watch-feed/*",
+            "/quiz/*",
+            "/ai-playlist/create",
+            "/personal-podcast/create",
+            "/agent/fullchat",
+            "/offline-backup",
+            "/cached-files",
+            "/upcoming-releases",
+            "/multi-user-plan-verification/*",
+            "/transition/*",
+            "/alexa-auth",
+            "/hifi/onboarding",
+            "/chat-invite/*",
+            "/recents",
+            "/taste-profile",
+            "/connect-device-picker",
+            "/parental-consent/education",
+            "/fast-track",
+            "/xr/*",
+            "/",
+            "/intl-??/album/*",
+            "/intl-??-??/album/*",
+            "/intl-??/artist/*",
+            "/intl-??-??/artist/*",
+            "/intl-??/track/*",
+            "/intl-??-??/track/*",
+            "/intl-??/user/*",
+            "/intl-??-??/user/*",
+            "/intl-??/id/*",
+            "/intl-??-??/id/*",
+            "/intl-??/show/*",
+            "/intl-??-??/show/*",
+            "/intl-??/episode/*",
+            "/intl-??-??/episode/*",
+            "/intl-??/playlist/*",
+            "/intl-??-??/playlist/*",
+            "/intl-??/home",
+            "/intl-??-??/home",
+            "/intl-??/playlist-format/*",
+            "/intl-??-??/playlist-format/*",
+            "/intl-??/browse/*",
+            "/intl-??-??/browse/*",
+            "/intl-??/browse",
+            "/intl-??-??/browse",
+            "/intl-??/search",
+            "/intl-??-??/search",
+            "/intl-??/search/*",
+            "/intl-??-??/search/*",
+            "/intl-??/blend/invitation",
+            "/intl-??-??/blend/invitation",
+            "/intl-??/blend/party/*",
+            "/intl-??-??/blend/party/*",
+            "/intl-??/blend/taste-match/*",
+            "/intl-??-??/blend/taste-match/*",
+            "/intl-??/blend/ci/*",
+            "/intl-??-??/blend/ci/*",
+            "/intl-??/jam",
+            "/intl-??-??/jam",
+            "/intl-??/jam/*",
+            "/intl-??-??/jam/*",
+            "/intl-??/integration/*/jam",
+            "/intl-??-??/integration/*/jam",
+            "/intl-??/room/*",
+            "/intl-??-??/room/*",
+            "/intl-??/config",
+            "/intl-??-??/config",
+            "/intl-??/preferences",
+            "/intl-??-??/preferences",
+            "/intl-??/settings/hifi",
+            "/intl-??-??/settings/hifi",
+            "/intl-??/settings/kids-family-exclude",
+            "/intl-??-??/settings/kids-family-exclude",
+            "/intl-??/settings/notifications/*",
+            "/intl-??-??/settings/notifications/*",
+            "/intl-??/concerts",
+            "/intl-??-??/concerts",
+            "/intl-??/concert/*",
+            "/intl-??-??/concert/*",
+            "/intl-??/concert-campaign/*",
+            "/intl-??-??/concert-campaign/*",
+            "/intl-??/genre/*",
+            "/intl-??-??/genre/*",
+            "/intl-??/cultural-moment/*",
+            "/intl-??-??/cultural-moment/*",
+            "/intl-??/daily-mix-hub",
+            "/intl-??-??/daily-mix-hub",
+            "/intl-??/made-for-you",
+            "/intl-??-??/made-for-you",
+            "/intl-??/charts",
+            "/intl-??-??/charts",
+            "/intl-??/collection",
+            "/intl-??-??/collection",
+            "/intl-??/collection/*",
+            "/intl-??-??/collection/*",
+            "/intl-??/clip/*",
+            "/intl-??-??/clip/*",
+            "/intl-??/podcast-chapter/*",
+            "/intl-??-??/podcast-chapter/*",
+            "/intl-??/carthing",
+            "/intl-??-??/carthing",
+            "/intl-??/radio",
+            "/intl-??-??/radio",
+            "/intl-??/station/*",
+            "/intl-??-??/station/*",
+            "/intl-??/socialsession/*",
+            "/intl-??-??/socialsession/*",
+            "/intl-??/tokenenabled/*",
+            "/intl-??-??/tokenenabled/*",
+            "/intl-??/site/*",
+            "/intl-??-??/site/*",
+            "/intl-??/presents/*",
+            "/intl-??-??/presents/*",
+            "/intl-??/sitemodal/*",
+            "/intl-??-??/sitemodal/*",
+            "/intl-??/wrapped",
+            "/intl-??-??/wrapped",
+            "/intl-??/wrapped/*",
+            "/intl-??-??/wrapped/*",
+            "/intl-??/datastories/wrapped",
+            "/intl-??-??/datastories/wrapped",
+            "/intl-??/datastories/*",
+            "/intl-??-??/datastories/*",
+            "/intl-??/kallax/*",
+            "/intl-??-??/kallax/*",
+            "/intl-??/new/*",
+            "/intl-??-??/new/*",
+            "/intl-??/playlists",
+            "/intl-??-??/playlists",
+            "/intl-??/playlists/by-you",
+            "/intl-??-??/playlists/by-you",
+            "/intl-??/collection/playlists",
+            "/intl-??-??/collection/playlists",
+            "/intl-??/prerelease/*",
+            "/intl-??-??/prerelease/*",
+            "/intl-??/music-video-prerelease/*",
+            "/intl-??-??/music-video-prerelease/*",
+            "/intl-??/aaa/t",
+            "/intl-??-??/aaa/t",
+            "/intl-??/internal/*",
+            "/intl-??-??/internal/*",
+            "/intl-??/birthdays/*",
+            "/intl-??-??/birthdays/*",
+            "/intl-??/listeningstats/*",
+            "/intl-??-??/listeningstats/*",
+            "/intl-??/listeningstats",
+            "/intl-??-??/listeningstats",
+            "/intl-??/listening-activity/*",
+            "/intl-??-??/listening-activity/*",
+            "/intl-??/watch-feed/*",
+            "/intl-??-??/watch-feed/*",
+            "/intl-??/quiz/*",
+            "/intl-??-??/quiz/*",
+            "/intl-??/ai-playlist/create",
+            "/intl-??-??/ai-playlist/create",
+            "/intl-??/personal-podcast/create",
+            "/intl-??-??/personal-podcast/create",
+            "/intl-??/agent/fullchat",
+            "/intl-??-??/agent/fullchat",
+            "/intl-??/offline-backup",
+            "/intl-??-??/offline-backup",
+            "/intl-??/cached-files",
+            "/intl-??-??/cached-files",
+            "/intl-??/upcoming-releases",
+            "/intl-??-??/upcoming-releases",
+            "/intl-??/multi-user-plan-verification/*",
+            "/intl-??-??/multi-user-plan-verification/*",
+            "/intl-??/transition/*",
+            "/intl-??-??/transition/*",
+            "/intl-??/alexa-auth",
+            "/intl-??-??/alexa-auth",
+            "/intl-??/hifi/onboarding",
+            "/intl-??-??/hifi/onboarding",
+            "/intl-??/chat-invite/*",
+            "/intl-??-??/chat-invite/*",
+            "/intl-??/recents",
+            "/intl-??-??/recents",
+            "/intl-??/taste-profile",
+            "/intl-??-??/taste-profile",
+            "/intl-??/connect-device-picker",
+            "/intl-??-??/connect-device-picker",
+            "/intl-??/parental-consent/education",
+            "/intl-??-??/parental-consent/education",
+            "/intl-??/fast-track",
+            "/intl-??-??/fast-track",
+            "/intl-??/xr/*",
+            "/intl-??-??/xr/*",
+            "/intl-??/",
+            "/intl-??-??/",
+            "/s/*",
+            "/intl-??/s/*",
+            "/intl-??-??/s/*"
+          ]
+        }
+      ]
+    },
+    "play.spotify.com": {
+      "source": "https://play.spotify.com/.well-known/apple-app-site-association",
+      "final_url": "https://open.spotify.com/.well-known/apple-app-site-association",
+      "rules_for_signed_app": [
+        {
+          "appID": "8W66MEA7DD.com.spotify.client",
+          "paths": [
+            "NOT /__noul__/*",
+            "/album/*",
+            "/artist/*",
+            "/track/*",
+            "/user/*",
+            "/id/*",
+            "/show/*",
+            "/episode/*",
+            "/playlist/*",
+            "/home",
+            "/playlist-format/*",
+            "/browse/*",
+            "/browse",
+            "/search",
+            "/search/*",
+            "/blend/invitation",
+            "/blend/party/*",
+            "/blend/taste-match/*",
+            "/blend/ci/*",
+            "/jam",
+            "/jam/*",
+            "/integration/*/jam",
+            "/room/*",
+            "/config",
+            "/preferences",
+            "/settings/hifi",
+            "/settings/kids-family-exclude",
+            "/settings/notifications/*",
+            "/concerts",
+            "/concert/*",
+            "/concert-campaign/*",
+            "/genre/*",
+            "/cultural-moment/*",
+            "/daily-mix-hub",
+            "/made-for-you",
+            "/charts",
+            "/collection",
+            "/collection/*",
+            "/clip/*",
+            "/podcast-chapter/*",
+            "/carthing",
+            "/radio",
+            "/station/*",
+            "/socialsession/*",
+            "/tokenenabled/*",
+            "/site/*",
+            "/presents/*",
+            "/sitemodal/*",
+            "/wrapped",
+            "/wrapped/*",
+            "/datastories/wrapped",
+            "/datastories/*",
+            "/kallax/*",
+            "/new/*",
+            "/playlists",
+            "/playlists/by-you",
+            "/collection/playlists",
+            "/prerelease/*",
+            "/music-video-prerelease/*",
+            "/aaa/t",
+            "/internal/*",
+            "/birthdays/*",
+            "/listeningstats/*",
+            "/listeningstats",
+            "/listening-activity/*",
+            "/watch-feed/*",
+            "/quiz/*",
+            "/ai-playlist/create",
+            "/personal-podcast/create",
+            "/agent/fullchat",
+            "/offline-backup",
+            "/cached-files",
+            "/upcoming-releases",
+            "/multi-user-plan-verification/*",
+            "/transition/*",
+            "/alexa-auth",
+            "/hifi/onboarding",
+            "/chat-invite/*",
+            "/recents",
+            "/taste-profile",
+            "/connect-device-picker",
+            "/parental-consent/education",
+            "/fast-track",
+            "/xr/*",
+            "/",
+            "/intl-??/album/*",
+            "/intl-??-??/album/*",
+            "/intl-??/artist/*",
+            "/intl-??-??/artist/*",
+            "/intl-??/track/*",
+            "/intl-??-??/track/*",
+            "/intl-??/user/*",
+            "/intl-??-??/user/*",
+            "/intl-??/id/*",
+            "/intl-??-??/id/*",
+            "/intl-??/show/*",
+            "/intl-??-??/show/*",
+            "/intl-??/episode/*",
+            "/intl-??-??/episode/*",
+            "/intl-??/playlist/*",
+            "/intl-??-??/playlist/*",
+            "/intl-??/home",
+            "/intl-??-??/home",
+            "/intl-??/playlist-format/*",
+            "/intl-??-??/playlist-format/*",
+            "/intl-??/browse/*",
+            "/intl-??-??/browse/*",
+            "/intl-??/browse",
+            "/intl-??-??/browse",
+            "/intl-??/search",
+            "/intl-??-??/search",
+            "/intl-??/search/*",
+            "/intl-??-??/search/*",
+            "/intl-??/blend/invitation",
+            "/intl-??-??/blend/invitation",
+            "/intl-??/blend/party/*",
+            "/intl-??-??/blend/party/*",
+            "/intl-??/blend/taste-match/*",
+            "/intl-??-??/blend/taste-match/*",
+            "/intl-??/blend/ci/*",
+            "/intl-??-??/blend/ci/*",
+            "/intl-??/jam",
+            "/intl-??-??/jam",
+            "/intl-??/jam/*",
+            "/intl-??-??/jam/*",
+            "/intl-??/integration/*/jam",
+            "/intl-??-??/integration/*/jam",
+            "/intl-??/room/*",
+            "/intl-??-??/room/*",
+            "/intl-??/config",
+            "/intl-??-??/config",
+            "/intl-??/preferences",
+            "/intl-??-??/preferences",
+            "/intl-??/settings/hifi",
+            "/intl-??-??/settings/hifi",
+            "/intl-??/settings/kids-family-exclude",
+            "/intl-??-??/settings/kids-family-exclude",
+            "/intl-??/settings/notifications/*",
+            "/intl-??-??/settings/notifications/*",
+            "/intl-??/concerts",
+            "/intl-??-??/concerts",
+            "/intl-??/concert/*",
+            "/intl-??-??/concert/*",
+            "/intl-??/concert-campaign/*",
+            "/intl-??-??/concert-campaign/*",
+            "/intl-??/genre/*",
+            "/intl-??-??/genre/*",
+            "/intl-??/cultural-moment/*",
+            "/intl-??-??/cultural-moment/*",
+            "/intl-??/daily-mix-hub",
+            "/intl-??-??/daily-mix-hub",
+            "/intl-??/made-for-you",
+            "/intl-??-??/made-for-you",
+            "/intl-??/charts",
+            "/intl-??-??/charts",
+            "/intl-??/collection",
+            "/intl-??-??/collection",
+            "/intl-??/collection/*",
+            "/intl-??-??/collection/*",
+            "/intl-??/clip/*",
+            "/intl-??-??/clip/*",
+            "/intl-??/podcast-chapter/*",
+            "/intl-??-??/podcast-chapter/*",
+            "/intl-??/carthing",
+            "/intl-??-??/carthing",
+            "/intl-??/radio",
+            "/intl-??-??/radio",
+            "/intl-??/station/*",
+            "/intl-??-??/station/*",
+            "/intl-??/socialsession/*",
+            "/intl-??-??/socialsession/*",
+            "/intl-??/tokenenabled/*",
+            "/intl-??-??/tokenenabled/*",
+            "/intl-??/site/*",
+            "/intl-??-??/site/*",
+            "/intl-??/presents/*",
+            "/intl-??-??/presents/*",
+            "/intl-??/sitemodal/*",
+            "/intl-??-??/sitemodal/*",
+            "/intl-??/wrapped",
+            "/intl-??-??/wrapped",
+            "/intl-??/wrapped/*",
+            "/intl-??-??/wrapped/*",
+            "/intl-??/datastories/wrapped",
+            "/intl-??-??/datastories/wrapped",
+            "/intl-??/datastories/*",
+            "/intl-??-??/datastories/*",
+            "/intl-??/kallax/*",
+            "/intl-??-??/kallax/*",
+            "/intl-??/new/*",
+            "/intl-??-??/new/*",
+            "/intl-??/playlists",
+            "/intl-??-??/playlists",
+            "/intl-??/playlists/by-you",
+            "/intl-??-??/playlists/by-you",
+            "/intl-??/collection/playlists",
+            "/intl-??-??/collection/playlists",
+            "/intl-??/prerelease/*",
+            "/intl-??-??/prerelease/*",
+            "/intl-??/music-video-prerelease/*",
+            "/intl-??-??/music-video-prerelease/*",
+            "/intl-??/aaa/t",
+            "/intl-??-??/aaa/t",
+            "/intl-??/internal/*",
+            "/intl-??-??/internal/*",
+            "/intl-??/birthdays/*",
+            "/intl-??-??/birthdays/*",
+            "/intl-??/listeningstats/*",
+            "/intl-??-??/listeningstats/*",
+            "/intl-??/listeningstats",
+            "/intl-??-??/listeningstats",
+            "/intl-??/listening-activity/*",
+            "/intl-??-??/listening-activity/*",
+            "/intl-??/watch-feed/*",
+            "/intl-??-??/watch-feed/*",
+            "/intl-??/quiz/*",
+            "/intl-??-??/quiz/*",
+            "/intl-??/ai-playlist/create",
+            "/intl-??-??/ai-playlist/create",
+            "/intl-??/personal-podcast/create",
+            "/intl-??-??/personal-podcast/create",
+            "/intl-??/agent/fullchat",
+            "/intl-??-??/agent/fullchat",
+            "/intl-??/offline-backup",
+            "/intl-??-??/offline-backup",
+            "/intl-??/cached-files",
+            "/intl-??-??/cached-files",
+            "/intl-??/upcoming-releases",
+            "/intl-??-??/upcoming-releases",
+            "/intl-??/multi-user-plan-verification/*",
+            "/intl-??-??/multi-user-plan-verification/*",
+            "/intl-??/transition/*",
+            "/intl-??-??/transition/*",
+            "/intl-??/alexa-auth",
+            "/intl-??-??/alexa-auth",
+            "/intl-??/hifi/onboarding",
+            "/intl-??-??/hifi/onboarding",
+            "/intl-??/chat-invite/*",
+            "/intl-??-??/chat-invite/*",
+            "/intl-??/recents",
+            "/intl-??-??/recents",
+            "/intl-??/taste-profile",
+            "/intl-??-??/taste-profile",
+            "/intl-??/connect-device-picker",
+            "/intl-??-??/connect-device-picker",
+            "/intl-??/parental-consent/education",
+            "/intl-??-??/parental-consent/education",
+            "/intl-??/fast-track",
+            "/intl-??-??/fast-track",
+            "/intl-??/xr/*",
+            "/intl-??-??/xr/*",
+            "/intl-??/",
+            "/intl-??-??/",
+            "/s/*",
+            "/intl-??/s/*",
+            "/intl-??-??/s/*"
+          ]
+        }
+      ]
+    },
+    "e3e85fbda0b93c236cc70b01a5c0a393.ulink.adjust.com": {
+      "source": "https://e3e85fbda0b93c236cc70b01a5c0a393.ulink.adjust.com/.well-known/apple-app-site-association",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "accounts.spotify.com": {
+      "source": "https://accounts.spotify.com/.well-known/apple-app-site-association",
+      "final_url": "https://accounts.spotify.com/.well-known/apple-app-site-association",
+      "rules_for_signed_app": [
+        {
+          "appID": "8W66MEA7DD.com.spotify.client",
+          "paths": [
+            "/recover/*",
+            "/pair",
+            "/inapp-authorize",
+            "/login/ott/music"
+          ]
+        }
+      ]
+    },
+    "q4mn.adj.st": {
+      "source": "https://q4mn.adj.st/.well-known/apple-app-site-association",
+      "final_url": "https://q4mn.adj.st/.well-known/apple-app-site-association",
+      "rules_for_signed_app": [
+        {
+          "appIDs": [
+            "8W66MEA7DD.com.spotify.client"
+          ],
+          "components": [
+            {
+              "/": "/*"
+            }
+          ]
+        }
+      ]
+    },
+    "partner-links.spotify.com": {
+      "source": "https://partner-links.spotify.com/.well-known/apple-app-site-association",
+      "final_url": "https://partner-links.spotify.com/.well-known/apple-app-site-association",
+      "rules_for_signed_app": [
+        {
+          "appID": "8W66MEA7DD.com.spotify.client",
+          "paths": [
+            "/authorize/*"
+          ]
+        }
+      ]
+    },
+    "spotify-alternate.app.link": {
+      "source": "https://spotify-alternate.app.link/.well-known/apple-app-site-association",
+      "final_url": "https://spotify-alternate.app.link/.well-known/apple-app-site-association",
+      "rules_for_signed_app": [
+        {
+          "appIDs": [
+            "8W66MEA7DD.com.spotify.client.internal",
+            "8W66MEA7DD.com.spotify.client",
+            "78U2H6KMAF.com.spotify.client",
+            "78U2H6KMAF.com.spotify.client.internal",
+            "GACAHMN7PB.com.spotify.client"
+          ],
+          "components": [
+            {
+              "/": "*",
+              "?": {
+                "$web_only": "true"
+              },
+              "exclude": true,
+              "comment": "Matches any URL whose path is * and which has a query item with name '$web_only' and value 'true' and instructs the system NOT to open it as a Universal link"
+            },
+            {
+              "/": "*",
+              "?": {
+                "%24web_only": "true"
+              },
+              "exclude": true,
+              "comment": "Matches any URL whose path is * and which has a query item with name '%24web_only' and value 'true' and instructs the system NOT to open it as a Universal link"
+            },
+            {
+              "/": "/e/*",
+              "exclude": true,
+              "comment": "Matches any URL whose path is /e/* and instructs the system NOT to open it as a Universal link"
+            },
+            {
+              "/": "*",
+              "comment": "Matches any URL whose path is * and instructs the system to open it as a Universal link"
+            },
+            {
+              "/": "/",
+              "comment": "Matches any URL whose path is / and instructs the system to open it as a Universal link"
+            }
+          ]
+        }
+      ]
+    },
+    "link.tospotify.com": {
+      "source": "https://link.tospotify.com/.well-known/apple-app-site-association",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    "spotify.test-app.link": {
+      "source": "https://spotify.test-app.link/.well-known/apple-app-site-association",
+      "final_url": "https://spotify.test-app.link/.well-known/apple-app-site-association",
+      "rules_for_signed_app": []
+    },
+    "spotify-alternate.test-app.link": {
+      "source": "https://spotify-alternate.test-app.link/.well-known/apple-app-site-association",
+      "final_url": "https://spotify-alternate.test-app.link/.well-known/apple-app-site-association",
+      "rules_for_signed_app": []
+    }
+  }
+}
